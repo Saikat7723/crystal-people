@@ -298,10 +298,10 @@
 .employee.night :is(article, select, td, button) {
   border-color: #394967;
 }
-.employee.night :is(article, select, .coach p) {
+.employee.night :is(article, select, .coach p, .coach ol) {
   background: #182440;
 }
-.employee.night :is(p, .coach) {
+.employee.night :is(p, .coach, .coach ol) {
   color: #cbd8f5;
 }
 .employee.night :is(th, .coach, .metrics) {

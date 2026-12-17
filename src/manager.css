@@ -428,7 +428,8 @@
 }
 .night .metrics,
 .night .coach,
-.night .coach p {
+.night .coach p,
+.night .coach ol {
   background: var(--bg);
   color: var(--text);
 }
