@@ -710,7 +710,7 @@
     content: "Trend ";
   }
   .manager .directory tbody td:nth-child(6) {
-    grid-area: 1/2;
+    grid-area: 1 / 2;
     text-align: right;
     align-self: center;
   }
@@ -1397,8 +1397,7 @@ body:has(.staffDrawer[open]) {
     flex: 0 0 32px;
   }
   .manager .directory tbody td:first-child {
-    grid-area: 1/1/2/3;
-    padding-right: 115px;
+    grid-area: 1 / 1;
   }
   .manager .directory thead th {
     white-space: nowrap;
@@ -1410,13 +1409,19 @@ body:has(.staffDrawer[open]) {
     min-width: 0;
   }
 }
-@container directory (width < 340px) {
+/* Give the identity and status separate rows on narrow phones. */
+@container directory (width < 460px) {
   .manager .directory tbody td:first-child {
-    padding-right: 5px;
+    grid-column: 1 / -1;
   }
   .manager .directory tbody td:nth-child(6) {
-    grid-area: auto / span 2;
+    grid-area: 2 / 1 / 3 / -1;
     text-align: left;
+  }
+  .manager .directory tbody td:first-child .identity b {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
   }
 }
 @media (max-width: 650px) {
